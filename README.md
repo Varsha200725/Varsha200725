@@ -27,8 +27,5 @@ Aspiring Generative AI Engineer, passionate about learning new technologies and 
 
 ### 🤝 Connect with Me
 
-- LinkedIn:
-linkedin.com/in/varsha-p-varshu-b63209385
----
-
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/varsha-p-varshu-b63209385/)
 ⭐ Thanks for visiting my GitHub profile!
