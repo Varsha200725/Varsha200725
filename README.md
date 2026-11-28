@@ -29,9 +29,9 @@
 
 ### 🚀 Projects
 
-- **SmartFlow AI** – Smart traffic management dashboard.
-- **C Programming Practice** – Collection of C programming exercises.
-- **NEMESIS_X** – Collaborative project.
+- **[SmartFlow AI](https://github.com/Varsha200725)** – Smart traffic management dashboard.
+- **[C Programming Practice](https://github.com/Varsha200725/c-programming-practice)** – Collection of C programming exercises.
+- **[NEMESIS_X](https://github.com/Varsha200725/NEMESIS_X)** – Collaborative project.
 
 ### 🎯 Career Goal
 
