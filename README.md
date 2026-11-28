@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Varsha P 👋
 
-<!--
-**Varsha200725/Varsha200725** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.E. Artificial Intelligence and Machine Learning Student
 
-Here are some ideas to get you started:
+🎓 Studying at PES Institute of Technology and Management, Shivamogga.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Software Development, Artificial Intelligence and Machine Learning.
+
+🌱 Currently learning and improving my skills in programming, DSA and AI technologies.
+
+### 🛠️ Skills & Technologies
+
+- **Programming:** C, Java, Python
+- **Web Development:** HTML, CSS, JavaScript
+- **Core Concepts:** Data Structures and Algorithms
+- **Interests:** Artificial Intelligence, Machine Learning, Generative AI
+
+### 🚀 Projects
+
+- **SmartFlow AI** – Smart traffic management dashboard.
+- **C Programming Practice** – Collection of C programming exercises.
+- **NEMESIS_X** – Collaborative project.
+
+### 🎯 Career Goal
+
+Aspiring Generative AI Engineer, passionate about learning new technologies and building real-world projects.
+
+### 🤝 Connect with Me
+
+- LinkedIn:
+linkedin.com/in/varsha-p-varshu-b63209385
+---
+
+⭐ Thanks for visiting my GitHub profile!
